@@ -39,6 +39,12 @@ body::before { content:''; position:fixed; inset:0; background-image:url("data:i
 .login-btn:hover { opacity:0.9; }
 .login-note { font-size:12px; color:var(--muted); margin-top:20px; line-height:1.6; text-align:center; }
 .login-note a { color:var(--gold); cursor:pointer; text-decoration:underline; }
+.login-about { font-size:13px; line-height:1.6; color:var(--text); margin-bottom:12px; text-align:left; }
+.login-about strong { color:var(--gold); font-weight:600; }
+.login-phases { font-size:12px; line-height:1.7; color:var(--muted); margin-bottom:16px; text-align:left; }
+.login-phases b { color:var(--text); font-weight:600; }
+.login-demo-btn { width:100%; background:transparent; border:1px solid var(--gold); color:var(--gold); padding:12px; font-size:12px; letter-spacing:2px; text-transform:uppercase; cursor:pointer; border-radius:3px; margin-bottom:20px; }
+.login-demo-btn:hover { background:var(--gold3); }
 
 /* ========== MAIN APP ========== */
 #app-screen { flex-direction:row; }
@@ -249,6 +255,9 @@ body::before { content:''; position:fixed; inset:0; background-image:url("data:i
   <div class="login-box">
     <div class="login-logo">Thematica</div>
     <div class="login-tagline">Reflexive Thematic Analysis · Braun & Clarke (2006)</div>
+    <p class="login-about">Built by <strong>Swati Bhat, MSc Psychology, University of Exeter</strong>, to make reflexive thematic analysis faster.</p>
+    <p class="login-phases"><b>All 6 phases:</b> 1 Familiarisation · 2 Coding · 3 Theme Sorting · 4 Review Themes · 5 Define Themes · 6 Write-up. Export your analysis at any phase.</p>
+    <button class="login-demo-btn" type="button" onclick="loadDemo()">Try the demo dataset →</button>
     <label class="login-label">Your name</label>
     <input class="login-input" id="login-name" placeholder="e.g. Swati Researcher" />
     <label class="login-label">Project title</label>
@@ -256,7 +265,7 @@ body::before { content:''; position:fixed; inset:0; background-image:url("data:i
     <label class="login-label">Institution (optional)</label>
     <input class="login-input" id="login-institution" placeholder="e.g. University of Exeter" />
     <button class="login-btn" onclick="doLogin()">Begin Analysis →</button>
-    <div class="login-note">No account needed. Your data stays entirely in your browser.<br><a onclick="loadDemo()">Load a demo dataset</a> to explore the tool first.</div>
+    <div class="login-note">No account needed. Your data stays entirely in your browser.</div>
   </div>
 </div>
 
